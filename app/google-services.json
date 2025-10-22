@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "713214833811",
+    "project_id": "gestion-tareas-b6677",
+    "storage_bucket": "gestion-tareas-b6677.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713214833811:android:4bd449598927a5a9844966",
+        "android_client_info": {
+          "package_name": "com.example.tareas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfPbvDHq4c51EIgQvjv-a8nYGHdrdMwW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
